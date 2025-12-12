@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="es-ES">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+        }
+
+        #contenedor {
+            /*display:flex =sus hijos se 
+            colocan horizontalmente*/
+            display: flex;
+            /*justify-content =alineacion horizontal 
+            flex-start: izquierda
+            center: centrado
+            flex-end: derecha
+            space-around:reparte el espacio entre los hijos y el borde
+            space-between: reparte el espacio SOLO entre los hijos
+            */
+            justify-content: space-between;
+            height: 300px;
+            border: 2px solid blue;
+            background-color: aqua;
+            /*aling-items: como la elineacion vertical
+            center: se centra verticalmente
+            flex-start: arriba
+            flex-end: abajo
+            stretch: ocupa todo el alto del contenedor
+            */
+            align-items: stretch;
+            /*
+            Flex-wrap:wrap permite romperse en lineas
+            */
+            flex-wrap: wrap;
+        }
+
+        .hijo {
+            background-color: pink;
+            border: 2px solid red;
+        }
+
+        #h1 {
+            width: 100%;
+        }
+
+        #h2,#h3 {
+            width: 50%;
+        }
+
+        header {
+            display: flex;
+            height: 200px;
+            justify-content: center;
+            align-items: center;
+            background-image: url("https://www.netixcloud.com/archivos/descargar/3de2a4e8-e7da-45cb-87c9-cd29e82d7078");
+            background-size: cover;
+        }
+
+        nav {
+            background-color: brown;
+            padding: 10px;
+            display: flex;
+            justify-content: space-around;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: white;
+            text-shadow: 3px 3px 3px black;
+        }
+
+        nav a:hover {
+            font-weight: bold;
+            color: yellow;
+        }
+
+        nav a:active {
+            font-weight: bold;
+            color: green;
+        }
+
+        #contenedor-qienes-somos {
+            display: flex;
+            border: 2px solid red;
+            justify-content: space-around;
+        }
+
+        #texto-quienes-somos, 
+        #imagen-quienes-somos {
+            width: 40%;
+        }
+
+        #texto-quienes-somos {
+            padding: 20px;
+        }
+
+        .titulo {
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            text-align: center;
+            text-shadow: 3px 3px 3px black;
+            color: red;
+            size: 2em;
+            padding: 10px;
+        }
+
+        /*sección nuestros clientes*/
+        #nuestros-clientes {
+            background-color: antiquewhite;
+        }
+        section {
+            padding: 10px;
+        }
+        #contenedor-nuestros-clientes {
+            display: flex;
+            border: 2px solid blue;
+            justify-content: space-around;
+        }
+        .cliente img {
+            width: 33%;
+            border-radius: 50%;
+        }
+        .cliente {
+            box-shadow: 3px 3px 3px black;
+            width: 25%;
+            background-color: white;
+            border-radius: 5px;
+            text-align: center;
+        }
+        .cliente p {
+            font-style: italic;
+        }
+
+        #contenedor-donde-estamos {
+            display: flex;
+        }
+
+        footer {
+            display: flex;
+            background-color: gray;
+            padding: 30px;
+            justify-content: space-around;
+            color: white;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            
+        }
+
+        footer div {
+            width: 30%;
+        }
+
+        footer div h2 {
+            text-align: center;
+        }
+
+        footer a {
+            text-decoration: none;
+            color: white;
+        }
+
+        #nuestros-servicios {
+            background-color: antiquewhite;
+        }
+        
+        #contenedor-nuestros-servicios {
+            display: flex;
+            border: 2px solid green;
+            padding: 10px;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+
+        .servicio {
+            width: 30%;
+            border: 2px solid blue;
+            text-align: center;
+        }
+
+        .servicio img {
+            width: 50%;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Talleres BOSCO</h1>
+    </header>
+
+    <nav>
+        <a class="item-menu" href="#Quienes somos">
+            Quienes somos
+        </a>
+
+        <a class="item-menu" href="#donde-estamos">
+            Dónde estamos
+        </a>
+
+        <a class="item-menu" href="#">
+            Que hacemos
+        </a>
+
+        <a class="item-menu" href="#">
+            Contacto
+        </a>
+    </nav>
+
+    <!--Seccion Quienes somos-->
+    <section id="Quienes somos">
+        <h1 class="titulo">
+            Quienes somos
+        </h1>
+        <div id="contenedor-qienes-somos">
+            <p id="texto-quienes-somos">
+                Somos una empresa de Alcazar fundada en 1995. Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta magnam exercitationem asperiores possimus dignissimos consectetur! Nemo voluptate natus, totam, sunt ipsa similique laboriosam aliquam corrupti inventore odit tempore quia labore.
+            </p>
+            <img id="imagen-quienes-somos" src="https://cdn2.hubspot.net/hubfs/500845/Im%C3%A1genes_Post/Septiembre/taller-mecanico.jpg" alt="">
+        </div>
+    </section>
+    <!--SECCIÓN NUESTROS CLIENTES-->
+    <section id="nuestros-clientes">
+        <h1 class="titulo">
+            Nuestros Clientes
+        </h1>
+        <div id="contenedor-nuestros-clientes">
+            <div class="cliente">
+                <img src="images/las-10-cualidades-de-una-persona-mas-valoradas-0_ai1.jpg" alt="">
+                <p>Son los mejores y más baratos</p>
+            </div>
+            <div class="cliente">
+                <img src="images/las-10-cualidades-de-una-persona-mas-valoradas-0_ai1.jpg" alt="">
+                <p>Son los mejores y más baratos</p>
+            </div>
+            <div class="cliente">
+                <img src="images/las-10-cualidades-de-una-persona-mas-valoradas-0_ai1.jpg" alt="">
+                <p>Son los mejores y más baratos</p>
+            </div>
+        </div>
+    </section>
+    <!--FIN DE SECCIÓN NUESTROS CLIENTES-->
+
+    <!--SECCIÓN DONDE ESTAMOS-->
+    <section id="donde-estamos">
+        <h1 class="titulo">
+            Dónde Estamos
+        </h1>
+        <div id="contenedor-donde-estamos">
+            <div id="texto-donde-estamos">
+            <p>
+                Estamos en Avenida de los institutos
+                S/N
+            </p>
+            <p>13600 Alcazar de San Juan</p>
+            <p>Ciudad Real (España)</p>
+            </div>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1999.3641461662082!2d-3.223403545287562!3d39.39153152650449!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd69af036cec6af9%3A0x3cb32e283081ecee!2sIES%20Juan%20Bosco!5e0!3m2!1ses!2ses!4v1765355030975!5m2!1ses!2ses" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </section>
+    <!--FIN SECCIÓN DONDE ESTAMOS-->
+
+    <!--SECCIÓN NUESTRO SERVICIO-->
+    <section id="nuestros-servicios">
+        <h1 class="titulo">
+            Nuestros servicios
+        </h1>
+        <div id="contenedor-nuestros-servicios">
+            <div class="servicio">
+                <p>Equilibrado de Ruedas</p>
+                <img src="images/llantacars-2019-11-800x823.jpg" alt="">
+            </div>
+
+            <div class="servicio">
+                <p>Cambio de Aceite</p>
+                <img src="images/llantacars-2019-11-800x823.jpg" alt="">
+            </div>
+
+            <div class="servicio">
+                <p>Chapa y Pintura</p>
+                <img src="images/llantacars-2019-11-800x823.jpg" alt="">
+            </div>
+
+            <div class="servicio">
+                <p>Repuestos</p>
+                <img src="images/llantacars-2019-11-800x823.jpg" alt="">
+            </div>
+
+            <div class="servicio">
+                <p>Cambio de Chasis</p>
+                <img src="images/llantacars-2019-11-800x823.jpg" alt="">
+            </div>
+
+            <div class="servicio">
+                <p>Centralitas</p>
+                <img src="images/llantacars-2019-11-800x823.jpg" alt="">
+            </div>
+        </div>
+    </section>
+    <!--SECCIÓN NUESTRO SERVICIO-->
+    <footer>
+        <div id="redes-sociales">
+            <h2>Redes Sociales</h2>
+            <ul>
+                <li><a href="http://wwww.facebook.com/talleresbosco">FaceBook</a></li>
+                <li><a href="http://wwww.twitter.com/talleresbosco">X (Antes Twitter)</a></li>
+                <li><a href="http://wwww.instagram.com/talleresbosco">Instagram</a></li>
+            </ul>
+        </div>
+
+        <div id="contacto">
+            <h2>Contacto</h2>
+            <p>
+            <a href="tel:926-457878">926-457878</a>
+            </p>
+            <p>
+            <a href="mailto:talleresbosco@gmail.com">email:talleresbosco@gmail.com</a>
+            </p>
+            <p>
+                Dirección: Avda.Los istitutos s/n
+            </p>
+        </div>
+
+        <div id="aviso-legal">
+            <h2>Aviso Legal</h2>
+            <p>Todo el contenido esta protegido por copyright y es propiedad de Talleres Bosco</p>
+        </div>
+    </footer>
+    
+
+    <div id="contenedor">
+        <div class="hijo" id="h1">
+            Hijo 1
+        </div>
+
+        <div class="hijo" id="h2">
+            Hijo 2
+        </div>
+
+        <div class="hijo" id="h3">
+            Hijo 3
+        </div>
+    </div>
+</body>
+</html>
